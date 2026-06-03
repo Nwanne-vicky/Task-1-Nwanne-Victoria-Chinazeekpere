@@ -1,4 +1,4 @@
-# Task-1-Nwanne-Victoria-Chinazeekpere
+# Task-1-Nwanne-Victoria-Chinazaekpere
 Repository for task 1 Data Analytics Track at Decodelabs
 # E-commerce Data Cleaning Project
 
